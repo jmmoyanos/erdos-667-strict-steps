@@ -246,8 +246,8 @@ are proved in this note. The [July report](https://erdosproblemaday.com/report/6
 uses the complement formulation and a stronger upper estimate. The
 [December submission](https://erdosproblemaday.com/submission/b5gfed)
 and its linked Lean source are the starting point for the layer recursion.
-See also [Yi Yu's earlier windows](https://aixiv.online/abs/2612.01501)
-for the use of rows and the deletion argument.
+The December note credits Yi Yu for the [earlier row count](https://zenodo.org/records/24766120)
+and cites [Yu's third note](https://zenodo.org/records/24766131) for the deletion argument.
 The metric argument for the digits is the classical growth law for Engel
 expansions, included here for completeness. See Erdős, Rényi and Szüsz,
 [On Engel's and Sylvester's series](https://users.renyi.hu/~p_erdos/1958-07.pdf#page=10)
